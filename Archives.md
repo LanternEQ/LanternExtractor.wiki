@@ -1,6 +1,6 @@
 Below is a table containing all Trilogy client archives and info about what they contain.
 
-**Important: If using LanternUnityTools, just extract with `all` and it will handle all of this extraction automatically.**
+**Important: If using LanternUnityTools, just extract with `all` and it will handle all of this automatically.**
 
 ### Characters
 EverQuest makes the models available in the archives below available anywhere. All other characters not in these archives are in zone files.
