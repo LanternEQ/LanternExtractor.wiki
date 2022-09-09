@@ -4,11 +4,9 @@ The LanternExtractor is a command line program meaning that it has no user inter
 Included in the same directory as your extractor binary is a `settings.txt` file. The file contains various options to customize the output from the extractor. You must ensure that the directory path is correctly set and points to a valid EverQuest Trilogy client folder. You can also set the desired output format. For more info on these formats, check the FAQ.
 
 ### Running the program
-The program must be run an argument containing the name of the archive you wish to extract.
+The program must be run an argument containing the name of the archive you wish to extract. You can also extract all archives in your EverQuest directory by specifying `all`. This may take several minutes to complete.
 
-TODO: Add full table of ALL archives from client.
-
-You can also extract all archives in your EverQuest directory by specifying `all`. This may take several minutes to complete.
+A full list of the archives and what they contain can be found [here](https://github.com/LanternEQ/LanternExtractor/wiki/Archives).
 
 All files are extracted into the `Exports/<ArchiveName>` folder.
 
