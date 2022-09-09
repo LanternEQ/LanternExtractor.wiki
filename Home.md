@@ -1,4 +1,3 @@
-# Overview
 The LanternExtractor is a command line program meaning that it has no user interface. The following is a guide for how to use it on various platforms. You can either compile the source yourself or you can download the latest binaries on the [releases page](https://github.com/LanternEQ/LanternExtractor/releases).
 
 ### Editing the settings file
