@@ -1,5 +1,3 @@
-# FAQ
-
 ### Which export format should I use?
 
 If you're planning on using the [LanternUnityTools](https://github.com/LanternEQ/LanternUnityTools) to import assets into Unity, or are looking to write a custom importer for a different engine, the intermediate format is what you need.
