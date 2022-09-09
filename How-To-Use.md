@@ -1,0 +1,31 @@
+# Overview
+The LanternExtractor is a command line program meaning that it has no user interface. The following is a guide for how to use it on various platforms. You can either compile the source yourself or you can download the latest binaries on the [releases page](https://github.com/LanternEQ/LanternExtractor/releases).
+
+### Editing the settings file
+Included in the same directory as your extractor binary is a `settings.txt` file. The file contains various options to customize the output from the extractor. You must ensure that the directory path is correctly set and points to a valid EverQuest Trilogy client folder. You can also set the desired output format. For more info on these formats, check the FAQ.
+
+### Running the program
+The program must be run an argument containing the name of the archive you wish to extract.
+
+TODO: Add full table of ALL archives from client.
+
+You can also extract all archives in your EverQuest directory by specifying `all`. This may take several minutes to complete.
+
+All files are extracted into the `Exports/<ArchiveName>` folder.
+
+### Windows 10
+1. Open the folder containing the `LanternExtractor` executable. 
+2. Click on the address bar at the top of the windows, type `cmd`, and then press Enter. This will open up a command prompt. 
+3. Type `lanternextractor <shortname>` where `<shortname>` is the name of the archive you want to extract. Press Enter.
+
+### Troubleshooting
+`No valid EQ files found for: '<archive>' at path: <your path>`
+
+Either the archive name you have entered is not valid, or the path you have set in your settings file is incorrect.
+
+`Usage: lantern.exe <filename/shortname/all>`
+
+You have not entered correct command line arguments. Ensure you have specified a single archive name or `all`.
+
+### Bugs and Requests
+Found an issue with the extractor that's not covered here? Want to request a feature? Create a [ticket](https://github.com/LanternEQ/LanternExtractor/issues) and we will see what we can do.
