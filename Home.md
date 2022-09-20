@@ -12,7 +12,7 @@ All files are extracted into the `Exports/<ArchiveName>` folder.
 
 ### Windows 10
 1. Open the folder containing the `LanternExtractor` executable. 
-2. Click on the address bar at the top of the windows, type `cmd`, and then press Enter. This will open up a command prompt. 
+2. Click on the address bar at the top of the windows, type `cmd`, and then press Enter. This will open up a command prompt pointed to the current directory. 
 3. Type `lanternextractor <shortname>` where `<shortname>` is the name of the archive you want to extract. Press Enter.
 
 ### Troubleshooting
