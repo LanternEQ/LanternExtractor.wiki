@@ -142,4 +142,4 @@ veeshan | Veeshan's Peak
 velketor | Velketor's Labrynth
 wakening | The Wakening Lands
 warslikswood | Warslilks Woods
-westwastes                Copy | Western Wastelands
+westwastes | Western Wastelands
